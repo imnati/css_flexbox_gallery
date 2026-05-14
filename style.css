@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "Vintagio";
+  src: url("./fonts/Vintagio Classico.otf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Vintagio", serif;
+  background-color: #ffffcc;
+}
+
+.header {
+  text-align: center;
+  padding: 32px;
+  background-color: #1a1a00;
+  color: #ffffcc;
+  border-bottom: 4px solid #ff6600;
+}
+
+.gallery {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+.gallery img {
+  width: 50%;
+  max-width: 350px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
